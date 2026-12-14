@@ -1,0 +1,47 @@
+# ---- Go (PC daemon) ----
+/dist/
+/interconnectd
+/interconnectd-helper
+*.exe
+*.test
+*.out
+*.prof
+
+# ---- Secrets / crypto material (NEVER commit) ----
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+trust_store.json
+trusted_clients.json
+*.secret
+/secrets/
+
+# ---- Android ----
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/.cxx/
+android/local.properties
+android/.idea/
+*.iml
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# ---- gomobile output ----
+mobile/*.aar
+mobile/*.jar
+
+# ---- Editors / OS / tooling ----
+.vscode/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+
+# ---- Local dev state ----
+*.local
+/.env

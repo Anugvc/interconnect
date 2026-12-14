@@ -1,0 +1,4 @@
+<resources>
+    <!-- Plain AppCompat theme; real UI/theming arrives with the Phase 3 login screen. -->
+    <style name="Theme.Interconnect" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
